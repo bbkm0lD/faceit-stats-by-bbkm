@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="FACEIT Stats by BBKM — незалежний проєкт аналітики Counter-Strike: профілі, матчі, карти, ELO та порівняння. Інтеграція API готується.">
+  <meta property="og:title" content="FACEIT Stats by BBKM">
+  <meta property="og:description" content="Independent Counter-Strike analytics project. FACEIT API integration is in development.">
+  <meta property="og:type" content="website">
+  <title>FACEIT Stats by BBKM</title>
+  <link rel="icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content">Перейти до вмісту</a>
+  <header class="mast">
+    <div class="frame mast-inner">
+      <a class="brand" href="./index.html" aria-label="FACEIT Stats by BBKM">
+        <img src="./bbkm.webp" width="42" height="42" alt="">
+        <span>FACEIT <b>Stats</b><small>by BBKM</small></span>
+      </a>
+      <nav aria-label="Navigation">
+        <a href="#about" data-en="Project">Про проєкт</a>
+        <a href="#features" data-en="Features">Можливості</a>
+        <a href="./privacy.html" data-en="Privacy">Конфіденційність</a>
+      </nav>
+      <div class="lang js-only" role="group" aria-label="Language">
+        <button type="button" data-language="uk" aria-pressed="true" aria-label="Українська">UA</button>
+        <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="frame" tabindex="-1">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-art" aria-hidden="true"><div class="target-grid"></div><img src="./bbkm.webp" width="365" height="365" alt=""></div>
+      <div class="hero-copy">
+        <p class="eyebrow">COUNTER-STRIKE · 5V5</p>
+        <h1 id="title">FACEIT <span>Stats</span><em>by BBKM</em></h1>
+        <p class="hero-description" data-en="From one match to a full season. A clearer view of your form, maps and progress in Counter-Strike.">Від одного матчу до цілого сезону. Більше розуміння своєї форми, карт і прогресу в Counter-Strike.</p>
+        <a class="button" href="#features" data-en="Explore the project">Можливості проєкту</a>
+        <p class="hero-note" data-en="An independent project by BBKM">Незалежний проєкт BBKM</p>
+      </div>
+    </section>
+    <aside class="status" aria-label="Project status">
+      <span class="status-mark" aria-hidden="true"></span>
+      <div><strong data-en="FACEIT API integration is in development">Готуємо підключення FACEIT API</strong><p data-en="This is the project presentation page. Live player search and match statistics are not available here yet.">Це сторінка презентації проєкту. Пошук гравців і завантаження статистики тут поки недоступні.</p></div>
+      <span class="tag" data-en="In development">У розробці</span>
+    </aside>
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div><p class="eyebrow" data-en="ABOUT THE PROJECT">ПРО ПРОЄКТ</p><h2 id="about-title" data-en="Understand your game.">Зрозумій свою гру.</h2></div>
+      <div class="about-copy"><p data-en="FACEIT Stats by BBKM is a web application project for reviewing CS2 and CS:GO 5v5 matches. It brings player profiles, performance trends and comparisons into one interface.">FACEIT Stats by BBKM — проєкт вебзастосунку для аналізу матчів CS2 та CS:GO 5v5. Він об’єднує профілі гравців, динаміку результатів і порівняння в одному інтерфейсі.</p><p data-en="The application is being prepared to work with the FACEIT Data API. Available metrics will depend on the data each source provides; missing values will remain marked as unavailable.">Застосунок готується до роботи з FACEIT Data API. Доступність показників залежатиме від даних джерел: відсутні значення позначатимуться як недоступні.</p></div>
+    </section>
+    <section id="features" class="section features" aria-labelledby="features-title">
+      <div class="section-heading"><div><p class="eyebrow" data-en="ANALYTICS">АНАЛІТИКА</p><h2 id="features-title" data-en="What is being built">Можливості застосунку</h2></div><p class="section-caption" data-en="For the full application, after API integration">Для повної версії після підключення API</p></div>
+      <div class="features-grid">
+        <article><span class="feature-symbol" aria-hidden="true">ELO</span><h3 data-en="Profile & rating">Профіль і рейтинг</h3><p data-en="Player profile, current FACEIT level and ELO. Historical ratings where provided by the data source.">Профіль гравця, поточний рівень FACEIT та ELO. Історичний рейтинг — за наявності даних у джерелі.</p></article>
+        <article><span class="feature-symbol" aria-hidden="true">W / L</span><h3 data-en="Match history">Історія матчів</h3><p data-en="Wins, losses and scoreboards, with filters for dates, maps and results.">Перемоги, поразки та протоколи. Фільтри за датою, картою й результатом матчу.</p></article>
+        <article><span class="feature-symbol" aria-hidden="true">K / D</span><h3 data-en="Maps & weapons">Карти та зброя</h3><p data-en="Kills, deaths, headshots and performance by map. Weapon breakdowns when the source supplies them.">Кіли, смерті, хедшоти й результати на картах. Деталізація зброї — коли її надає джерело.</p></article>
+        <article><span class="feature-symbol" aria-hidden="true">VS</span><h3 data-en="Player comparison">Порівняння</h3><p data-en="Compare two players or two periods for the same player, with shared or independent filters.">Два гравці або два періоди одного профілю. Спільні чи незалежні фільтри вибірки.</p></article>
+        <article><span class="feature-symbol" aria-hidden="true">30 / 90</span><h3 data-en="Performance over time">Динаміка форми</h3><p data-en="Charts across matches, days and weeks to explore performance over the selected period.">Графіки за матчами, днями й тижнями, щоб відстежувати результати протягом вибраного періоду.</p></article>
+        <article><span class="feature-symbol" aria-hidden="true">CSV</span><h3 data-en="Exports">Експорт</h3><p data-en="Export selected analysis in CSV or JSON where permitted by the data provider's terms.">Експорт вибраної аналітики у CSV або JSON у межах дозволеного умовами постачальника даних.</p></article>
+      </div>
+    </section>
+    <section class="data-note section" aria-labelledby="data-title">
+      <div><p class="eyebrow" data-en="DATA & TRANSPARENCY">ДАНІ ТА ПРОЗОРІСТЬ</p><h2 id="data-title" data-en="Know what the numbers mean.">Розумій, звідки цифри.</h2></div>
+      <div><p data-en="The planned primary source is the FACEIT Data API. Estimates and incomplete data will be labeled separately from source values.">Основне заплановане джерело — FACEIT Data API. Оцінки й неповні дані позначатимуться окремо від показників, отриманих із джерела.</p><a class="text-link" href="https://docs.faceit.com/" target="_blank" rel="noopener noreferrer" data-en="FACEIT developer documentation">Документація FACEIT для розробників</a></div>
+    </section>
+  </main>
+  <footer class="frame footer"><div><strong>FACEIT Stats by BBKM</strong><p data-en="An independent project. Not affiliated with or endorsed by FACEIT.">Незалежний проєкт. Не пов’язаний із FACEIT і не є його офіційним продуктом.</p></div><div class="footer-links"><a href="./privacy.html" data-en="Privacy">Конфіденційність</a><a href="./LICENSE">MIT · © 2024 Ansat Euler</a></div></footer>
+</body>
+</html>
